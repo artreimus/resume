@@ -1,0 +1,174 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Arthur Reimus Dabe Lechoncito
+% Based on template by Sourabh Bajaj
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+% Just in case someone needs a heading that does not need to be in a list
+\newcommand{\resumeHeading}[4]{
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{{\Large Arthur Reimus Dabe Lechoncito}} & {\small Email: \href{mailto:arthurlechoncito@gmail.com}{arthurlechoncito@gmail.com}}\\
+  {\small \href{https://linkedin.com/in/arthur-lechoncito}{linkedin.com/in/arthur-lechoncito}} & {\small Mobile: \href{tel:+639287295730}{+63-928-729-5730}} \\
+  {\small \href{https://ylanglabs.com}{Portfolio: ylanglabs.com}} & {\small \href{https://github.com/artreimus}{GitHub: github.com/artreimus}}
+\end{tabular*}
+
+%-----------SUMMARY-----------------
+\section{Profile}
+\small{AI Architect at IBM building secure, production-grade AI solutions for enterprise clients, from concept through production using Security and Privacy by Design.}
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {AI Architect}{Dec 2025 -- Present}
+      {IBM}{Philippines}
+      \resumeItemListStart
+        \resumeItem{Pioneered \textbf{Generative AI capability}, establishing enterprise solution patterns and mentoring engineers through architecture reviews to unblock Japan client delivery.}
+        \resumeItem{Led \textbf{AI Code Review tool} architecture and delivery from concept to commercialization, coordinating across product, engineering, and governance teams under \textbf{Security and Privacy by Design (SPBD)} principles.}
+        \resumeItem{Designed \textbf{secure cloud architecture} with IAM, secrets management, audit logging, and encryption to meet enterprise compliance and production readiness.}
+        \resumeItem{Owned \textbf{SPBD readiness} for enterprise AI assets, aligning architecture controls and governance evidence for production launch approvals.}
+        \resumeItem{Managed \textbf{deployment CloudFormation and CI/CD setup} with automated deployment and automated security scanning required by \textbf{SPBD} for AI product.}
+        \resumeItem{Created internal translator tool with ability to translate text, documents, and images using an ensemble of Traditional AI and Generative AI models grounded in a glossary, enabling seamless client delivery in other languages.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {AI Engineer}{May 2024 -- Dec 2025}
+      {IBM}{Philippines}
+      \resumeItemListStart
+        \resumeItem{Developed \textbf{Wizflow}, an AI workflow builder within the IBM Consulting Advantage Platform, owning the Next.js + SASS frontend and no-code orchestration canvas.}
+        \resumeItem{Enabled IBM Consulting teams globally to combine agents, assistants, and models into custom workflows, with rollout programs achieving \textbf{60\% faster} automation delivery in 10 weeks.}
+        \resumeItem{Built \textbf{GenAI data pipeline for Fortune 100 logistics leader} automating financial document parsing at 100K+ monthly documents with \textbf{98\% extraction accuracy} and downstream system integration.}
+        \resumeItem{Built a \textbf{local COBOL modernization agent} deployed in the client environment to modernize legacy COBOL code, shrinking analysis cycles by \textbf{75\%}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer}{Mar 2023 -- May 2024}
+      {IBM}{Philippines}
+      \resumeItemListStart
+        \resumeItem{Led development of \textbf{IBM Intelligent Invoice Match and Verification for SAP}, an AI-powered solution with LangGraph, Docling, RAG, and AWS for invoice reconciliation using GenAI.}
+        \resumeItem{Cut \textbf{contract leakage by 65\%} and deployed to \textbf{10+ enterprise clients} with SAP and AWS.}
+        \resumeItem{Delivered \textbf{AI agents for Philippines' largest bank} via VS Code extension that enforces internal guidelines and automates SDLC tasks, lifting developer throughput by \textbf{60\%}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {B.S. in Computer Engineering}{2022}
+      {Mapua University}{Philippines}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------------
+\section{Technical Skills}
+  \resumeSubHeadingListStart
+    \small{\item{
+      \textbf{Generative AI}: LLMs, RAG, Agent Skills, Agentic AI Spec Driven Development, LangChain, LangGraph, CrewAI, DSPy, OpenClaw, Model Context Protocol (MCP), Agent-to-Agent (A2A), SageMaker, watsonx, Amazon Bedrock, Azure AI Foundry \\
+      \textbf{Full-Stack}: React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind, SASS, Python, FastAPI, Node.js, Express.js \\
+      \textbf{Cloud \& DevOps}: AWS, Azure, IBM Cloud, Docker, Git, CI/CD automation, observability \\
+      \textbf{Data}: SQL, NoSQL, vector databases, data pipelines, data lakes
+    }}
+  \resumeSubHeadingListEnd
+
+
+%-----------CERTIFICATIONS-----------------
+\section{Certifications \& Recognition}
+  \resumeSubHeadingListStart
+    \resumeSubItem{7x AWS Certified: GenAI Developer - Professional; ML - Specialty; ML Engineer - Associate; Data Engineer - Associate; Solutions Architect - Associate; AI Practitioner; Cloud Practitioner}
+    \resumeSubItem{AWS Community Builder 2026 - AI Engineering}
+    \resumeSubItem{IBM Generative \& Agentic AI Expert - Architect; IBM Tech Awardee 2026;}
+    \resumeSubItem{2x IBM Global Hackathon winner}
+    \resumeSubItem{Publication: "Tongue Print Biometric Recognition using ORB" (2022)}
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
